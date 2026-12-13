@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mental Health Text Classification | Precious Okolo</title>
+    <meta
+      name="description"
+      content="TensorFlow NLP experiments for classifying mental health signals"
+    />
+    <link rel="stylesheet" href="/styles/style.css" />
+    <script type="module" src="/scripts/demos.js"></script>
+    <link rel="stylesheet" href="/styles/external-links.css" />
+    <script type="module" src="/scripts/external-links.js"></script>
+  </head>
+  <body class="page-work">
+    <!-- site-header:project -->
+    <main id="main">
+      <section
+        class="wrap inner-head case-head demo-head"
+        aria-labelledby="project-title"
+      >
+        <a class="back" href="/work/">All projects</a>
+        <p class="eyebrow">EXPERIMENT · 2026</p>
+        <h1 id="project-title">Mental Health Text Classification.</h1>
+        <figure
+          class="demo banner-only"
+          aria-label="Project overview for Mental Health Text Classification"
+          data-project-demo="mental-health-text-classification"
+        >
+          <div class="demo-screen">
+            <svg
+              class="demo-art scene scene-text"
+              viewBox="0 0 960 500"
+              preserveAspectRatio="xMidYMid slice"
+              aria-hidden="true"
+              focusable="false"
+              style="--scene: #9ae6de"
+            >
+              <defs>
+                <pattern
+                  id="scene-grid"
+                  width="24"
+                  height="24"
+                  patternUnits="userSpaceOnUse"
+                >
+                  <circle cx="2" cy="2" r="1.15" fill="#9ae6de" opacity=".19" />
+                </pattern>
+                <radialGradient id="scene-light">
+                  <stop stop-color="#3b999b" stop-opacity=".56" />
+                  <stop offset="1" stop-color="#3b999b" stop-opacity="0" />
+                </radialGradient>
+              </defs>
+              <rect width="960" height="500" fill="url(#scene-grid)" />
+              <ellipse
+                cx="480"
+                cy="250"
+                rx="438"
+                ry="247"
+                fill="url(#scene-light)"
+              />
+              <rect
+                class="tile"
+                x="162"
+                y="186"
+                width="294"
+                height="129"
+                rx="16"
+              />
+              <text class="label" text-anchor="start" x="193" y="223">
+                Input text
+              </text>
+              <line class="rail" x1="193" y1="252" x2="414" y2="252" />
+              <line class="rail" x1="193" y1="281" x2="369" y2="281" />
+              <rect
+                class="soft text-highlight"
+                x="233"
+                y="241"
+                width="62"
+                height="22"
+                rx="4"
+              />
+              <rect
+                class="soft text-highlight text-late"
+                x="305"
+                y="270"
+                width="46"
+                height="22"
+                rx="4"
+              />
+              <path
+                class="rail"
+                d="M456 250H502 M502 250Q513 250 530 170 M502 250H530 M502 250Q513 250 530 330"
+              />
+              <g class="text-class" style="--delay: 0.34s">
+                <rect
+                  class="tile"
+                  x="533"
+                  y="144"
+                  width="239"
+                  height="52"
+                  rx="8"
+                />
+                <text class="label" text-anchor="start" x="559" y="177">
+                  Normal
+                </text>
+              </g>
+              <g class="text-class" style="--delay: 0.48s">
+                <rect
+                  class="tile"
+                  x="533"
+                  y="224"
+                  width="239"
+                  height="52"
+                  rx="8"
+                />
+                <text class="label" text-anchor="start" x="559" y="257">
+                  Depression
+                </text>
+              </g>
+              <g class="text-class" style="--delay: 0.62s">
+                <rect
+                  class="tile"
+                  x="533"
+                  y="304"
+                  width="239"
+                  height="52"
+                  rx="8"
+                />
+                <text class="label" text-anchor="start" x="559" y="337">
+                  Suicidal
+                </text>
+              </g>
+            </svg>
+            <span class="demo-label">PROJECT OVERVIEW</span>
+            <button
+              class="demo-play"
+              type="button"
+              aria-label="Play Mental Health Text Classification demo"
+              hidden
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <path fill="currentColor" d="M8 5v14l11-7z" />
+              </svg>
+            </button>
+          </div>
+          <figcaption>
+            <span class="demo-status">Project illustration</span
+            ><a
+              class="demo-youtube"
+              hidden
+              target="_top"
+              rel="noopener noreferrer"
+              >Open on YouTube</a
+            ><button class="demo-stop" type="button" hidden>Close video</button>
+          </figcaption>
+        </figure>
+      </section>
+      <div class="wrap project-context">
+        <p>
+          An NLP study comparing TensorFlow models for labelling social-media
+          text.
+        </p>
+        <div class="case-role">Solo Developer</div>
+        <div class="actions">
+          <a
+            class="button secondary"
+            href="https://github.com/kayceejenz/mental_health_text_classification"
+            target="_top"
+            rel="noopener noreferrer"
+            >View source</a
+          ><a
+            class="button secondary"
+            href="https://colab.research.google.com/github/kayceejenz/mental_health_text_classification/blob/main/mental_health_classification.ipynb"
+            target="_top"
+            rel="noopener noreferrer"
+            >Open notebook</a
+          >
+        </div>
+      </div>
+      <div class="wrap case-content compact-case">
+        <section class="case-copy" id="case-study" aria-label="Case study">
+          <h2 id="what-i-built">What I built</h2>
+          <dl class="build-list">
+            <div>
+              <dt>Data preparation</dt>
+              <dd>
+                Combined and balanced public social-media datasets into three
+                text categories.
+              </dd>
+            </div>
+            <div>
+              <dt>Model comparison</dt>
+              <dd>
+                Tested six TensorFlow models using frozen and fine-tuned NNLM
+                embeddings.
+              </dd>
+            </div>
+            <div>
+              <dt>Evaluation</dt>
+              <dd>
+                Compared per-class precision, recall and F1, and used confusion
+                matrices to inspect errors.
+              </dd>
+            </div>
+          </dl>
+        </section>
+        <nav class="case-nav" aria-label="Case studies">
+          <a
+            class="button secondary"
+            href="/projects/rag-experimentation-platform/"
+            >Previous project</a
+          ><a class="button secondary" href="/projects/syncboard/"
+            >Next project</a
+          >
+        </nav>
+      </div>
+    </main>
+    <!-- site-footer -->
+  </body>
+</html>
