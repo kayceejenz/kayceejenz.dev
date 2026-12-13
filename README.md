@@ -9,7 +9,7 @@ npm ci
 npm run dev
 ```
 
-Run `npm test` to type-check, build, and verify the generated pages. Use `npm run preview` to check the production build locally.
+Use `npm run format` to format the source. Run `npm test` to check formatting and types, build the site, and verify the generated pages. Use `npm run preview` to check the production build locally.
 
 ## Where to make changes
 
