@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PayFlow | Precious Okolo</title>
+    <meta
+      name="description"
+      content="Event-sourced, saga-orchestrated wallet and payments platform"
+    />
+    <link rel="stylesheet" href="/styles/style.css" />
+    <script type="module" src="/scripts/demos.js"></script>
+    <link rel="stylesheet" href="/styles/external-links.css" />
+    <script type="module" src="/scripts/external-links.js"></script>
+  </head>
+  <body class="page-work">
+    <!-- site-header:project -->
+    <main id="main">
+      <section
+        class="wrap inner-head case-head demo-head"
+        aria-labelledby="project-title"
+      >
+        <a class="back" href="/work/">All projects</a>
+        <p class="eyebrow">EXPERIMENT · 2026</p>
+        <h1 id="project-title">PayFlow.</h1>
+        <figure
+          class="demo banner-only"
+          aria-label="Project overview for PayFlow"
+          data-project-demo="payflow"
+        >
+          <div class="demo-screen">
+            <svg
+              class="demo-art scene scene-ledger"
+              viewBox="0 0 960 500"
+              preserveAspectRatio="xMidYMid slice"
+              aria-hidden="true"
+              focusable="false"
+              style="--scene: #ffbadb"
+            >
+              <defs>
+                <pattern
+                  id="scene-grid"
+                  width="24"
+                  height="24"
+                  patternUnits="userSpaceOnUse"
+                >
+                  <circle cx="2" cy="2" r="1.15" fill="#ffbadb" opacity=".19" />
+                </pattern>
+                <radialGradient id="scene-light">
+                  <stop stop-color="#ac4897" stop-opacity=".56" />
+                  <stop offset="1" stop-color="#ac4897" stop-opacity="0" />
+                </radialGradient>
+              </defs>
+              <rect width="960" height="500" fill="url(#scene-grid)" />
+              <ellipse
+                cx="480"
+                cy="250"
+                rx="438"
+                ry="247"
+                fill="url(#scene-light)"
+              />
+              <text class="scene-title" text-anchor="middle" x="480" y="123">
+                Double-entry ledger
+              </text>
+              <path class="rail" d="M312 194V326 M645 194V326 M312 259H645" />
+              <g class="ledger-post" style="--delay: 0.1s">
+                <rect
+                  class="tile"
+                  x="180"
+                  y="192"
+                  width="264"
+                  height="37"
+                  rx="6"
+                />
+                <rect
+                  class="tile"
+                  x="514"
+                  y="192"
+                  width="264"
+                  height="37"
+                  rx="6"
+                />
+                <line class="rail" x1="206" y1="210" x2="278" y2="210" />
+                <line class="rail" x1="539" y1="210" x2="621" y2="210" />
+              </g>
+              <g class="ledger-post" style="--delay: 0.33s">
+                <rect
+                  class="tile"
+                  x="180"
+                  y="244"
+                  width="264"
+                  height="37"
+                  rx="6"
+                />
+                <rect
+                  class="tile"
+                  x="514"
+                  y="244"
+                  width="264"
+                  height="37"
+                  rx="6"
+                />
+                <line class="rail" x1="206" y1="262" x2="301" y2="262" />
+                <line class="rail" x1="539" y1="262" x2="637" y2="262" />
+              </g>
+              <g class="ledger-post" style="--delay: 0.56s">
+                <rect
+                  class="tile"
+                  x="180"
+                  y="296"
+                  width="264"
+                  height="37"
+                  rx="6"
+                />
+                <rect
+                  class="tile"
+                  x="514"
+                  y="296"
+                  width="264"
+                  height="37"
+                  rx="6"
+                />
+                <line class="rail" x1="206" y1="314" x2="324" y2="314" />
+                <line class="rail" x1="539" y1="314" x2="653" y2="314" />
+              </g>
+              <text class="label" text-anchor="middle" x="311" y="378">
+                Debit
+              </text>
+              <text class="label" text-anchor="middle" x="647" y="378">
+                Credit
+              </text>
+              <circle class="spark ledger-event" cx="480" cy="263" r="9" />
+            </svg>
+            <span class="demo-label">PROJECT OVERVIEW</span>
+            <button
+              class="demo-play"
+              type="button"
+              aria-label="Play PayFlow demo"
+              hidden
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <path fill="currentColor" d="M8 5v14l11-7z" />
+              </svg>
+            </button>
+          </div>
+          <figcaption>
+            <span class="demo-status">Project illustration</span
+            ><a
+              class="demo-youtube"
+              hidden
+              target="_top"
+              rel="noopener noreferrer"
+              >Open on YouTube</a
+            ><button class="demo-stop" type="button" hidden>Close video</button>
+          </figcaption>
+        </figure>
+      </section>
+      <div class="wrap project-context">
+        <p>
+          A .NET payments experiment with a double-entry ledger and event-driven
+          services.
+        </p>
+        <div class="case-role">Solo Developer</div>
+        <div class="actions">
+          <a
+            class="button secondary"
+            href="https://github.com/kayceejenz/PayFlow"
+            target="_top"
+            rel="noopener noreferrer"
+            >View source</a
+          >
+        </div>
+      </div>
+      <div class="wrap case-content compact-case">
+        <section class="case-copy" id="case-study" aria-label="Case study">
+          <h2 id="what-i-built">What I built</h2>
+          <dl class="build-list">
+            <div>
+              <dt>Wallet and ledger</dt>
+              <dd>Built top-ups and transfers around a double-entry ledger.</dd>
+            </div>
+            <div>
+              <dt>Merchant payments</dt>
+              <dd>
+                Coordinated authorisation, capture and release across services,
+                with safe retries.
+              </dd>
+            </div>
+            <div>
+              <dt>Events</dt>
+              <dd>
+                Saved state changes and outgoing events together before
+                publishing to RabbitMQ.
+              </dd>
+            </div>
+            <div>
+              <dt>Failure testing</dt>
+              <dd>
+                Simulated an unreliable funding service to exercise retries and
+                reversals.
+              </dd>
+            </div>
+          </dl>
+        </section>
+        <nav class="case-nav" aria-label="Case studies">
+          <a class="button secondary" href="/projects/school-portal/"
+            >Previous project</a
+          ><a class="button secondary" href="/work/">All projects</a>
+        </nav>
+      </div>
+    </main>
+    <!-- site-footer -->
+  </body>
+</html>
